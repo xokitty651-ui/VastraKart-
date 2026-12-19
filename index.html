@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>VastraKart — Bespoke Indian Couture & 3D Tailoring Marketplace</title>
+    <meta name="description" content="Discover skilled local tailors, preview custom Indian couture in 3D, stitch with your own fabric, and track doorstep tailoring live." />
+    <link rel="canonical" href="https://www.vastraKart.in/" />
+    <meta property="og:title" content="VastraKart — Bespoke Indian Couture & 3D Tailoring Marketplace" />
+    <meta property="og:description" content="Discover skilled local tailors, preview custom Indian couture in 3D, stitch with your own fabric, and track doorstep tailoring live." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.vastraKart.in/" />
+    <meta property="og:site_name" content="VastraKart" />
+    <meta property="og:image" content="https://www.vastraKart.in/pwa-512x512.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://www.vastraKart.in/" />
+    <meta name="twitter:title" content="VastraKart — Bespoke Indian Couture & 3D Tailoring Marketplace" />
+    <meta name="twitter:description" content="Discover skilled local tailors, preview custom Indian couture in 3D, stitch with your own fabric, and track doorstep tailoring live." />
+    <meta name="twitter:image" content="https://www.vastraKart.in/pwa-512x512.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "VastraKart",
+        "url": "https://www.vastraKart.in/",
+        "applicationCategory": "ShoppingApplication",
+        "operatingSystem": "All",
+        "description": "Discover skilled local tailors, preview custom Indian couture in 3D, stitch with your own fabric, and track doorstep tailoring live."
+      }
+    </script>
+    <meta name="theme-color" content="#F6F5F0" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0E1015" media="(prefers-color-scheme: dark)" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="VastraKart" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem('vastrakart_theme') || 'system';
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = savedTheme === 'dark' || (savedTheme === 'system' && prefersDark);
+          document.documentElement.classList.toggle('dark', isDark);
+          document.documentElement.dataset.themeMode = savedTheme;
+
+          var savedLang = localStorage.getItem('vastrakart_lang') || 'en';
+          var validLangs = ['en', 'kn', 'hi', 'te', 'ta', 'ml'];
+          if (validLangs.indexOf(savedLang) !== -1) {
+            document.documentElement.lang = savedLang;
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[var(--vk-bg)] text-[var(--vk-ink)] antialiased selection:bg-[#141B29]/15 dark:selection:bg-[#D4A853]/25">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

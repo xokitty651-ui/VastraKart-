@@ -1,0 +1,6 @@
+{
+  "name": "VastraKart",
+  "description": "A luxury fashion-tech & bespoke tailoring marketplace connecting customers with local tailoring ateliers, custom stitching workflows, doorstep measurements, and live order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
